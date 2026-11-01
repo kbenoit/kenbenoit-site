@@ -1,10 +1,10 @@
 {
-  "fetched": "2026-10-16",
+  "fetched": "2026-11-01",
   "packages": {
     "quanteda": {
-      "version": "4.5.0",
+      "version": "4.5.1",
       "title": "Quantitative Analysis of Textual Data",
-      "downloads_total": 2140569,
+      "downloads_total": 2275154,
       "coauthors": [
         "Kohei Watanabe",
         "Haiyan Wang",
@@ -19,7 +19,7 @@
     "quanteda.textstats": {
       "version": "0.97.2",
       "title": "Textual Statistics for the Quantitative Analysis of Textual Data",
-      "downloads_total": 309916,
+      "downloads_total": 321360,
       "coauthors": [
         "Kohei Watanabe",
         "Haiyan Wang",
@@ -31,7 +31,7 @@
     "quanteda.textplots": {
       "version": "0.96.1",
       "title": "Plots for the Quantitative Analysis of Textual Data",
-      "downloads_total": 230333,
+      "downloads_total": 238212,
       "coauthors": [
         "Kohei Watanabe",
         "Haiyan Wang",
@@ -44,7 +44,7 @@
     "quanteda.textmodels": {
       "version": "0.9.10",
       "title": "Scaling Models and Classifiers for Textual Data",
-      "downloads_total": 213337,
+      "downloads_total": 218953,
       "coauthors": [
         "Kohei Watanabe",
         "Haiyan Wang",
@@ -58,13 +58,13 @@
     "quanteda.tidy": {
       "version": "0.4",
       "title": "tidyverse Extensions for quanteda",
-      "downloads_total": 2478,
+      "downloads_total": 2640,
       "bibtex": true
     },
     "readtext": {
       "version": "0.92.1",
       "title": "Import and Handling for Plain and Formatted Text Files",
-      "downloads_total": 576573,
+      "downloads_total": 591426,
       "coauthors": [
         "Adam Obeng"
       ],
@@ -73,7 +73,7 @@
     "spacyr": {
       "version": "1.3.0",
       "title": "Wrapper to the spaCy NLP Library",
-      "downloads_total": 440812,
+      "downloads_total": 446349,
       "coauthors": [
         "Akitaka Matsuo"
       ],
@@ -91,7 +91,7 @@
     "stopwords": {
       "version": "2.3",
       "title": "Multilingual Stopword Lists",
-      "downloads_total": 2160690,
+      "downloads_total": 2293728,
       "coauthors": [
         "David Muhr",
         "Kohei Watanabe"
@@ -101,13 +101,13 @@
     "nsyllable": {
       "version": "1.0.1",
       "title": "Count Syllables in Character Vectors",
-      "downloads_total": 207553,
+      "downloads_total": 217841,
       "bibtex": true
     },
     "quallmer": {
-      "version": "0.5.0",
+      "version": "0.6.0",
       "title": "Qualitative Analysis with Large Language Models",
-      "downloads_total": 3012,
+      "downloads_total": 3333,
       "coauthors": [
         "Seraphine F. Maerz"
       ],
@@ -116,7 +116,7 @@
     "quallmer.app": {
       "version": "0.1.0",
       "title": "Interactive Validation App for quallmer",
-      "downloads_total": 3068,
+      "downloads_total": 3210,
       "coauthors": [
         "Seraphine F. Maerz"
       ],
@@ -125,7 +125,7 @@
     "tokenizers": {
       "version": "0.3.0",
       "title": "Fast, Consistent Tokenization of Natural Language Text",
-      "downloads_total": 4596517,
+      "downloads_total": 4826104,
       "coauthors": [
         "Lincoln A. Mullen",
         "Os Keyes",
@@ -137,13 +137,13 @@
     "tidytext": {
       "version": "0.4.3",
       "title": "Text Mining using dplyr, ggplot2, and Other Tidy Tools",
-      "downloads_total": 4950541,
+      "downloads_total": 5179378,
       "bibtex": true
     },
     "ellmer": {
       "version": "0.5.0",
       "title": "Chat with Large Language Models",
-      "downloads_total": 211317,
+      "downloads_total": 224371,
       "bibtex": true
     }
   }
